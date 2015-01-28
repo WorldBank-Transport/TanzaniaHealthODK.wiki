@@ -1,5 +1,5 @@
 
-![Mbagala, Dar es Salaam](http://162.243.57.235/static/external/wahanga.jpg)
+![Dispensary, Mbagala](http://162.243.57.235/static/external/mbagala-dispensary.jpg)
 
 Few days ago we went to out to conduct a field test on Tanzania Health Mapping Android App. It was a nice and useful experience
 
