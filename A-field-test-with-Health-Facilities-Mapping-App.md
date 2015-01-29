@@ -14,4 +14,4 @@ We had no idea on either names, number or directions to facilities that we are g
 
 Another thing that we realized is  having a sort of identification that explains who you are and what are you doing whenever you are on these kind of survey activities is very useful . This will help you when you will have to pass some security checks and it may make it easier to explain to other people that need them involved. Also if possible it is better to have a simple list of facilities that you are expecting to visit for you to plan things before going to filed.
 
-Generally the everything were fine, and we were able to do what we wanted. The only technical complain I would expect from users will be issues related to Internet connectivity.
+Installation and fetching of the blank form are has to be only once. The application was designed to also work offline therefore no worries if internet connectivity is bad because you a user will need to install the app and fetch the blank form only once and users can always send the collected data to the server later once they have a more reliable connectivity.
